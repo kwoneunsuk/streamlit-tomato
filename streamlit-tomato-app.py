@@ -34,7 +34,7 @@ if st.button("예측하기"):
     })
 
     # 예측
-    prediction = model.predict(input_scaled)
+    prediction = model.predict(input_data)
 
     # 결과 출력
     st.subheader("📊 예측 결과")
